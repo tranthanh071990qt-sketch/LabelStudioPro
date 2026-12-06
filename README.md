@@ -1,2 +1,0 @@
-# LabelStudioPro
-Barcoder
